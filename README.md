@@ -3,6 +3,8 @@
 Home lab for SOC / Blue Team practice: alert triage, log analysis and incident response.
 Built with free tools only. All attacks are simulated against my own VMs, on an isolated host-only network.
 
+[Leia em português](README.pt-BR.md)
+
 ## Status
 
 - [x] VMware Workstation Pro 17
